@@ -7,7 +7,7 @@
   "license": "MIT",
   "scripts": {
     "compile": "tsc -w",
-    "start": "nodemon lib/app"
+    "start": "node init && nodemon lib/app"
   },
   "devDependencies": {
     "@types/bcrypt": "^5.0.0",
